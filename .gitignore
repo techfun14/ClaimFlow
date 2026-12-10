@@ -1,0 +1,18 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
