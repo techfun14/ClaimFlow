@@ -204,3 +204,16 @@ Each history entry must record:
 - Date and time of the action.
 
 The claim history must be available for auditing purposes.
+
+## 6. Module Ownership and Responsibilities
+
+This section defines the allocation of ClaimFlow modules among the project team members. Each member is responsible for the development, implementation, testing, and documentation of their assigned modules.
+
+| Module       | Owner          |
+| ------------ | -------------- |
+| Registration | Abinayashree B |
+| Documents    | Ch Hema durga  |
+| Numbering    | Utkarsh Jain   |
+| Calculation  | Utkarsh Jain   |
+| Stages       | Ch Hema durga  |
+| Loader       | Abinayashree B |
