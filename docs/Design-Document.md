@@ -217,3 +217,22 @@ This section defines the allocation of ClaimFlow modules among the project team 
 | Calculation  | Utkarsh Jain   |
 | Stages       | Ch Hema durga  |
 | Loader       | Abinayashree B |
+## 7. Claim Registration and Cover Validation
+
+### 7.1 Overview
+
+A claim must be registered against an existing member record in the client's data.
+
+### 7.2 Cover Validation Rule
+
+The system must validate the member's insurance cover using the claim admission date. Cover is valid from the start date through the end date, inclusive. If the admission date falls outside this period, claim registration must be rejected.
+
+### 7.3 Validation Outcomes
+
+- If the admission date is within the cover period, claim registration is allowed.
+- If the admission date is before the cover start date or after the cover end date, claim registration is refused with an appropriate error message.
+
+### 7.4 Testing
+
+- Claim registration succeeds when cover is in force on the admission date.
+- Claim registration is rejected when cover is not in force on the admission date.
