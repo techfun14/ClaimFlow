@@ -1,5 +1,5 @@
 package com.ClaimFlow.ClaimCore.service;
-
+// This layer contains the business logic of the application. 
 import com.ClaimFlow.ClaimCore.entity.Organisation;
 import com.ClaimFlow.ClaimCore.repository.OrganisationRepository;
 
