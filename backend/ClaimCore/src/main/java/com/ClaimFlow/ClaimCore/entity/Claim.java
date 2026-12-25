@@ -48,10 +48,12 @@ public class Claim {
         precision = 12,
         scale = 2
     )
+    @Builder.Default
     private BigDecimal claimAmount = BigDecimal.ZERO;
 
     @Column(name = "status", nullable = false, length = 50)
-    private String status = "SUBMITTED";
+    @Builder.Default
+    private String status = "REGISTERED";
 
     @Column(name = "submitted_at")
     private LocalDateTime submittedAt;

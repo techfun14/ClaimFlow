@@ -13,10 +13,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/claims")
-public class ClaimController {
+public class ClaimQueryController {
     private final JdbcTemplate jdbcTemplate;
 
-    public ClaimController(JdbcTemplate jdbcTemplate) {
+    public ClaimQueryController(JdbcTemplate jdbcTemplate) {
         this.jdbcTemplate = jdbcTemplate;
     }
 

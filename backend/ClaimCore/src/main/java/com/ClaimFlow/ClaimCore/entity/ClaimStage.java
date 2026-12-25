@@ -1,0 +1,23 @@
+
+package com.ClaimFlow.ClaimCore.entity;
+
+public enum ClaimStage {
+
+    REGISTERED,
+
+    UNDER_REVIEW,
+
+    QUERY_RAISED,
+
+    INITIALLY_APPROVED,
+
+    ENHANCEMENT_REQUESTED,
+
+    FINAL_BILL_RECEIVED,
+
+    FINALLY_APPROVED,
+
+    DENIED,
+
+    CLOSED
+}
